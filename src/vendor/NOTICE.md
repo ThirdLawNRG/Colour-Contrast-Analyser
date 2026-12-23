@@ -1,0 +1,2 @@
+- lcms.js, lcms-wasm.bin: lcms-wasm 1.0.5 by Matt DesLauriers and yoya, built on Little CMS by Marti Maria. MIT, see LCMS-LICENSE.md.
+- FOGRA39L_coated.icc: Kai-Uwe Behrmann, from the CTAN colorprofiles package. zlib/libpng licence; the file states it is free of known copyright restrictions.
